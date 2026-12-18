@@ -5,7 +5,7 @@ mode = "dark"
 
 accent = "#00FF41"
 selection = "#0F3D1F"
-muted = "#2A2A2A"
+muted = "#1F6B34"
 
 background = "#000000"
 dark_background = "#000000"
@@ -36,8 +36,9 @@ bright_blue = "#B8FFD0"
 bright_magenta = "#D0FFE8"
 
 # The terminal's "bright black", which shells use for dim text such as
-# autosuggestions. Omarchy derives it from `muted` (#2A2A2A, about 1.5:1 on
-# black, invisible) and pushes this slot into open terminals whenever a theme is
-# applied, so it is set here. Terminal windows opened later read their config
-# from Omarchy's template, which an installed theme cannot override.
+# autosuggestions. Omarchy would derive it from `muted` (#1F6B34, about 3.2:1 on
+# black, a little dim for text meant to be read), so it is set to the brighter
+# #008F23 here. Omarchy pushes this slot into open terminals whenever a theme is
+# applied. Terminal windows opened later read their config from Omarchy's
+# template, which an installed theme cannot override.
 color8 = "#008F23"
