@@ -63,8 +63,8 @@ Developed and tested with Omarchy 4.6.1.
   into the theme's green palette
   - **Gate** — a glowing ring gate at the top of a mossy stone stair (the
     default wallpaper)
-  - **Garden** — an ancient misty forest with sunlight pouring through the
-    canopy onto a flowering meadow
+  - **Forest** — an ancient forest wrapped in mist, with sunlight pouring
+    through the canopy onto a flowering meadow
   - **Blossom** — a flowering cherry branch against a green aurora over a lake
 - `unlock.webp` — a transparent emblem that spells OMARCHY in Norse runes
   (see [The artwork](#the-artwork))
