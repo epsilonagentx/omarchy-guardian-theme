@@ -48,13 +48,17 @@ Developed and tested with Omarchy 4.6.1.
 ## Included
 
 - Complete dark palette in `colors.toml`. Omarchy generates the terminal,
-  Hyprland, bar, btop, Neovim, VS Code and other app colours from it
+  Hyprland, bar, btop, Neovim, VS Code and other app colours from it. `muted`
+  is a dim green (`#1F6B34`, 3.2:1 on black) rather than a dark grey, so
+  Neovim comments and line numbers, btop dividers and similar faint text can
+  still be read
 - `vscode-theme.json` — Omarchy's own VS Code colour theme for this palette,
   with one change: dim text and icons (inactive activity-bar icons, tab names,
   line numbers, comments, placeholders, breadcrumbs and the like) use `#008F23`
-  instead of `muted` (`#2A2A2A`), which is nearly invisible on black. Borders
-  and backgrounds are unchanged. It is built from Omarchy's template, so it
-  has to be rebuilt after any change to `colors.toml`
+  instead of `muted`, which is a little dim for text in an editor. Borders and
+  backgrounds keep a very dark grey (`#2A2A2A`) so they stay faint. It is
+  built from Omarchy's template, so it has to be rebuilt after any change to
+  `colors.toml`
 - `shell.toml` — Omarchy's own shell surface file for this palette (bar,
   menus, popups, lock screen), with one change: the selected row in the Apps
   window (`Super + Alt + Space`), the Omarchy menu, the clipboard and the emoji
