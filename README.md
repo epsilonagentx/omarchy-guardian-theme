@@ -16,6 +16,12 @@ Cycle through the three wallpapers with `omarchy theme bg next`. Update all
 Git-installed themes with `omarchy theme update`, or remove this one with
 `omarchy theme remove guardian`.
 
+Omarchy starts a newly installed theme on its first wallpaper by file name, so
+Guardian opens on the gate. If you reinstall or re-select Guardian while it is
+already active, Omarchy moves on to the next wallpaper, the forest. To get the
+gate back, pick it in `omarchy theme bg-switcher`, or run
+`omarchy theme bg set ~/.config/omarchy/themes/guardian/backgrounds/1-gate.webp`.
+
 The boot splash, its disk-unlock prompt and the login screen take their colours
 from the theme on their own, so nothing extra is needed for them.
 
