@@ -13,7 +13,7 @@ darker_background = "#000000"
 lighter_background = "#0D130D"
 
 foreground = "#00FF41"
-dark_foreground = "#4D4D4D"
+dark_foreground = "#008F23"
 light_foreground = "#39FF6A"
 bright_foreground = "#D4FFE0"
 
